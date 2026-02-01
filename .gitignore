@@ -1,0 +1,5 @@
+# Ignore local dataset and model weights
+data/
+*.h5
+__pycache__/
+.DS_Store
